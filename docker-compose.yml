@@ -1,12 +1,34 @@
 services:
+  redpanda:
+    image: redpandadata/redpanda:v24.2.11
+    command:
+      - redpanda start
+      - --overprovisioned
+      - --smp 1
+      - --memory 512M
+      - --reserve-memory 0M
+      - --node-id 0
+      - --check=false
+      - --kafka-addr internal://0.0.0.0:9092,external://0.0.0.0:19092
+      - --advertise-kafka-addr internal://redpanda:9092,external://localhost:19092
+    ports: ["19092:19092"]
+
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+
   api:
     build: ./backend
     env_file: .env
+    environment:
+      - REDIS_URL=redis://redis:6379/0
+      - REDPANDA_BROKERS=redpanda:9092
     ports: ["8000:8000"]
     volumes: ["./rules:/app/rules:ro", "./data:/app/data", "./assets:/app/assets:ro", "./storage:/app/storage"]
+    depends_on: [redis, redpanda]
+
   frontend:
     build: ./frontend
     ports: ["3000:3000"]
     environment: ["NEXT_PUBLIC_API=http://localhost:8000"]
     depends_on: [api]
-  # redis + celery worker: add when dynamic sandbox is enabled (stretch)

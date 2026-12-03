@@ -8,11 +8,16 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=ROOT / ".env", extra="ignore")
     app_env: str = "dev"
     db_url: str = "sqlite:///./apkshield.db"
-    cors_origins: str = "http://localhost:3000"
+    cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
     bank_api_keys: str = "demo-bank-key-1"
     indicator_salt: str = "change-me"
     max_upload_mb: int = 60
     adb_path: str = ""
+    redis_url: str = ""                 # e.g. redis://localhost:6379/0 (optional; in-memory fallback)
+    redpanda_brokers: str = ""          # e.g. localhost:9092 (optional; in-memory stream bus fallback)
+    graph_window_sec: int = 3600        # sliding window for mule & campaign graph
+    graph_refresh_sec: float = 2.0      # micro-batch graph refresh cadence
+    latency_budget_ms: float = 200.0    # p95 SLA target
     rules_dir: Path = ROOT / "rules"
     data_dir: Path = ROOT / "data"
     assets_dir: Path = ROOT / "assets"

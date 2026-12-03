@@ -1,9 +1,20 @@
 {
- "verdict": {"safe": "Looks safe", "suspicious": "Be careful: do not install yet", "malicious": "Dangerous: do not install"},
+ "verdict": {
+  "safe": "Looks safe",
+  "suspicious": "Be careful: do not install yet",
+  "malicious": "Dangerous: do not install",
+  "allow": "Payment allowed",
+  "step_up": "Extra check needed before paying",
+  "hold": "Blocked to protect your money"
+ },
  "action": {
   "safe": "No warning signs found. Still, install only from the official Play Store.",
   "suspicious": "Do not install. Call your bank on the number printed on your card or passbook to check.",
-  "malicious": "Do not install or open it. Delete the message. If you already installed it, use Rescue mode now."},
+  "malicious": "Do not install or open it. Delete the message. If you already installed it, use Rescue mode now.",
+  "allow": "Transaction looks normal.",
+  "step_up": "Complete biometric or callback verification. Confirm you know this payee and were not asked to install any app.",
+  "hold": "Transfer paused to prevent fraud. Call your bank or 1930 if you did not authorize this or installed a suspicious app."
+ },
  "reasons": {
   "READ_SMS": "It can read your text messages, including bank OTPs.",
   "RECEIVE_SMS": "It can intercept incoming messages such as OTPs.",
@@ -22,5 +33,22 @@
   "PKG_LOOKALIKE": "Its internal name looks like a real bank app but is not.",
   "CERT_MISMATCH": "It uses a bank's name but is not signed by that bank.",
   "LURE_HIGH": "The message that came with it uses pressure tricks such as KYC or account-blocked threats.",
-  "GENUINE_APP": "This matches the official app and its signature."}
+  "GENUINE_APP": "This matches the official app and its signature.",
+  "DEVICE_MALWARE": "A dangerous or fake banking app was recently detected on this device.",
+  "OVERLAY_ACTIVE": "An active app on your phone can capture OTPs or overlay fake screens.",
+  "PAYEE_MULE_RING": "The receiver account is linked to a suspected mule cash-out ring.",
+  "CAMPAIGN_LINKED": "This device or payee connects to a known fraud APK campaign.",
+  "SIM_SWAP_RECENT": "Your SIM card or device changed recently, which is common in account takeovers.",
+  "AMOUNT_SPIKE": "The payment amount is much higher than your usual pattern.",
+  "VELOCITY_SPIKE": "Multiple rapid transfers happened in a very short time.",
+  "NEW_PAYEE_HIGH": "You are sending a large amount to a brand-new receiver.",
+  "UPI_COLLECT_TRAP": "This is a 'Collect Money' request asking you to enter your PIN — entering PIN deducts money, never receives it.",
+  "QR_TAMPERED": "The QR code receiver or amount does not match the merchant details.",
+  "SCREENSHOT_TAMPER": "The payment screenshot shows signs of digital editing or an invalid UTR number.",
+  "VOICE_CLONE_RISK": "The call or voice sample has synthetic/deepfake voice characteristics.",
+  "LIVENESS_FAIL": "Face liveness check failed or looks like a screen replay.",
+  "DEVICE_REUSE": "The same phone has been used across multiple different accounts.",
+  "DOC_TAMPER": "The uploaded bank statement or document has metadata or balance-math discrepancies.",
+  "GEO_MISMATCH": "The field collection GPS location is far from the verified customer address."
+ }
 }

@@ -9,14 +9,16 @@ networkx
 reportlab
 httpx
 pytest
-# analysis (optional but recommended)
-androguard
-# ml (needed only for train.py / trained model)
+websockets
+numpy
+pandas
 scikit-learn
 xgboost
 shap
+river
+redis
 joblib
-pandas
-# optional: QR decode, voice
+androguard
 opencv-python-headless
+pillow
 gTTS
