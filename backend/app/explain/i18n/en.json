@@ -1,0 +1,26 @@
+{
+ "verdict": {"safe": "Looks safe", "suspicious": "Be careful: do not install yet", "malicious": "Dangerous: do not install"},
+ "action": {
+  "safe": "No warning signs found. Still, install only from the official Play Store.",
+  "suspicious": "Do not install. Call your bank on the number printed on your card or passbook to check.",
+  "malicious": "Do not install or open it. Delete the message. If you already installed it, use Rescue mode now."},
+ "reasons": {
+  "READ_SMS": "It can read your text messages, including bank OTPs.",
+  "RECEIVE_SMS": "It can intercept incoming messages such as OTPs.",
+  "SEND_SMS": "It can send SMS from your phone without you knowing.",
+  "ACCESSIBILITY": "It asks to control your screen, which fraudsters use to tap buttons for you.",
+  "OVERLAY": "It can draw fake screens on top of your real banking app.",
+  "DEVICE_ADMIN": "It asks for admin rights, which makes it hard to remove.",
+  "INSTALL_PKGS": "It can install other apps on your phone.",
+  "CONTACTS": "It can read your contacts.",
+  "DYNAMIC_LOAD": "It can download and run hidden code later.",
+  "SMS_API": "It contains code to send SMS messages.",
+  "WEBVIEW_BUNDLED": "It carries a hidden web page inside, a common trick to copy a bank login screen.",
+  "RAW_IP_URL": "It talks to a raw internet address instead of a normal website.",
+  "PACKED": "Its code is deliberately scrambled to hide what it does.",
+  "LABEL_CLONE": "It pretends to be a bank app ({bank}).",
+  "PKG_LOOKALIKE": "Its internal name looks like a real bank app but is not.",
+  "CERT_MISMATCH": "It uses a bank's name but is not signed by that bank.",
+  "LURE_HIGH": "The message that came with it uses pressure tricks such as KYC or account-blocked threats.",
+  "GENUINE_APP": "This matches the official app and its signature."}
+}

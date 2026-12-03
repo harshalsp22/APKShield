@@ -1,0 +1,22 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy>=2
+pydantic>=2
+pydantic-settings
+pyyaml
+networkx
+reportlab
+httpx
+pytest
+# analysis (optional but recommended)
+androguard
+# ml (needed only for train.py / trained model)
+scikit-learn
+xgboost
+shap
+joblib
+pandas
+# optional: QR decode, voice
+opencv-python-headless
+gTTS

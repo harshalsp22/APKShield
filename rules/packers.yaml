@@ -1,0 +1,5 @@
+packers:
+  - {name: Bangcle, markers: ["libsecexe.so", "libsecmain.so"]}
+  - {name: Ijiami, markers: ["libexec.so", "ijiami.dat"]}
+  - {name: 360 Jiagu, markers: ["libjiagu.so", "libjiagu_a64.so"]}
+  - {name: Tencent Legu, markers: ["libshella", "libtup.so"]}

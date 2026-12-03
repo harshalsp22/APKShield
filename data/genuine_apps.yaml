@@ -1,0 +1,11 @@
+# Registry of genuine apps used by impersonation.py.
+# IMPORTANT: fill cert_sha256 yourself from the official Play Store build (apksigner verify --print-certs).
+# verified: false means the package name is from memory and must be checked before the demo.
+apps:
+  - {label: "YONO SBI", bank: "SBI", package: "com.sbi.lotusintouch", cert_sha256: "", verified: false}
+  - {label: "iMobile Pay", bank: "ICICI", package: "com.csam.icici.bank.imobile", cert_sha256: "", verified: false}
+  - {label: "HDFC Bank MobileBanking", bank: "HDFC", package: "com.snapwork.hdfc", cert_sha256: "", verified: false}
+  - {label: "Axis Mobile", bank: "Axis", package: "com.axis.mobile", cert_sha256: "", verified: false}
+  - {label: "Canara ai1", bank: "Canara", package: "com.canarabank.mobility", cert_sha256: "", verified: false}
+  - {label: "Karnataka Bank mPower", bank: "Karnataka Bank", package: "", cert_sha256: "", verified: false}
+  - {label: "BHIM", bank: "NPCI", package: "in.org.npci.upiapp", cert_sha256: "", verified: false}

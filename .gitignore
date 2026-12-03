@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.db
+node_modules/
+.next/
+data/datasets/*.csv
+data/demo_samples/*.apk
+storage/
+backend/app/ml/model.joblib

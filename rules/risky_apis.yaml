@@ -1,0 +1,34 @@
+# Weights feed the rule-based scorer (fallback) and are also ML features.
+permissions:
+  android.permission.READ_SMS: 12
+  android.permission.RECEIVE_SMS: 14
+  android.permission.SEND_SMS: 10
+  android.permission.BIND_ACCESSIBILITY_SERVICE: 20
+  android.permission.SYSTEM_ALERT_WINDOW: 14
+  android.permission.REQUEST_INSTALL_PACKAGES: 8
+  android.permission.BIND_DEVICE_ADMIN: 16
+  android.permission.READ_CONTACTS: 5
+  android.permission.READ_CALL_LOG: 5
+  android.permission.RECORD_AUDIO: 4
+  android.permission.PACKAGE_USAGE_STATS: 6
+api_strings:
+  "Landroid/telephony/SmsManager;": 6
+  "Ldalvik/system/DexClassLoader;": 8
+  "Landroid/webkit/JavascriptInterface;": 3
+  "Landroid/accessibilityservice/AccessibilityService;": 8
+thresholds:
+  suspicious: 30
+  malicious: 60
+other_weights:   # non-permission features (reason codes)
+  DYNAMIC_LOAD: 8
+  SMS_API: 6
+  WEBVIEW_BUNDLED: 10
+  RAW_IP_URL: 10
+  PACKED: 8
+  LABEL_CLONE: 25
+  PKG_LOOKALIKE: 20
+  CERT_MISMATCH: 35
+  LURE_HIGH: 15
+domain_allowlist:   # never used to link campaigns (common SDK / platform domains)
+  [schemas.android.com, www.w3.org, android.com, google.com, googleapis.com, gstatic.com, firebase.google.com,
+   firebaseio.com, github.com, apache.org, mozilla.org, play.google.com, xmlpull.org, example.com]

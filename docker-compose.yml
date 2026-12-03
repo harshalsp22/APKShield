@@ -1,0 +1,12 @@
+services:
+  api:
+    build: ./backend
+    env_file: .env
+    ports: ["8000:8000"]
+    volumes: ["./rules:/app/rules:ro", "./data:/app/data", "./assets:/app/assets:ro", "./storage:/app/storage"]
+  frontend:
+    build: ./frontend
+    ports: ["3000:3000"]
+    environment: ["NEXT_PUBLIC_API=http://localhost:8000"]
+    depends_on: [api]
+  # redis + celery worker: add when dynamic sandbox is enabled (stretch)

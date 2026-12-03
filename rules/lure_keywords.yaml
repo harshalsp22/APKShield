@@ -1,0 +1,25 @@
+# weight per phrase hit. Add more phrases freely.
+en:
+  - {p: "kyc", w: 3}
+  - {p: "update your kyc", w: 5}
+  - {p: "account will be blocked", w: 6}
+  - {p: "account blocked", w: 5}
+  - {p: "within 24 hours", w: 3}
+  - {p: "download the app", w: 3}
+  - {p: ".apk", w: 8}
+  - {p: "pm kisan", w: 3}
+  - {p: "electricity bill", w: 3}
+  - {p: "reward points", w: 4}
+  - {p: "pan card", w: 2}
+hi:
+  - {p: "केवाईसी", w: 4}
+  - {p: "खाता बंद", w: 6}
+  - {p: "तुरंत", w: 2}
+  - {p: "ऐप डाउनलोड", w: 4}
+  - {p: "रिवॉर्ड पॉइंट", w: 4}
+kn:
+  - {p: "ಕೆವೈಸಿ", w: 4}
+  - {p: "ಖಾತೆ ನಿರ್ಬಂಧ", w: 6}
+  - {p: "ತಕ್ಷಣ", w: 2}
+  - {p: "ಆ್ಯಪ್ ಡೌನ್‌ಲೋಡ್", w: 4}
+  - {p: "ರಿವಾರ್ಡ್ ಪಾಯಿಂಟ್", w: 4}
